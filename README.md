@@ -1,5 +1,7 @@
 # EX01 Developing a Simple Webserver
-## Date:
+## Date:07/12/2026
+## name: jai prajana v
+## reg no:212226040200
 
 ## AIM:
 To develop a simple webserver to serve html pages and display the Windows Specifications of your Laptop.
